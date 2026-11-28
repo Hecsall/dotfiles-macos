@@ -3,6 +3,7 @@
 
 # Editor
 brew "nano"
+brew "nanorc"
 
 # Node.js version manager (replaces nvm)
 brew "volta"
@@ -26,3 +27,6 @@ brew "imagemagick"
 
 # Docker Desktop replacement
 cask "orbstack"
+
+# Claude
+cask "claude-code"

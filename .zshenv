@@ -23,3 +23,6 @@ export PATH="$VOLTA_HOME/bin:$PATH"
 
 # uv / user-local binaries
 export PATH="$HOME/.local/bin:$PATH"
+
+# Private environment (private submodule)
+[[ -f "$PRIVATE_DOTFILES_PATH/.zshenv" ]] && source "$PRIVATE_DOTFILES_PATH/.zshenv"
