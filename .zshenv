@@ -14,9 +14,11 @@ if [[ -d /opt/homebrew/bin ]]; then
   export PATH="/opt/homebrew/bin:/opt/homebrew/sbin:$PATH"
 fi
 
-# Volta (Node.js version manager)
-export VOLTA_HOME="$HOME/.volta"
-export PATH="$VOLTA_HOME/bin:$PATH"
+# mise (Node.js version manager). Shims make the pinned tools available to
+# non-interactive shells too (scripts, editors); interactive shells also run
+# `mise activate` from .zshrc.
+export MISE_SHIMS="${MISE_DATA_DIR:-$HOME/.local/share/mise}/shims"
+export PATH="$MISE_SHIMS:$PATH"
 
 # Rust / Cargo
 [[ -f "$HOME/.cargo/env" ]] && source "$HOME/.cargo/env"

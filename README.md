@@ -6,7 +6,7 @@ plain Homebrew formulae and sourced directly.
 
 ## Toolchain
 
-- **Node.js** → [Volta](https://volta.sh)
+- **Node.js** → [mise](https://mise.jdx.dev)
 - **Python** → [uv](https://docs.astral.sh/uv/)
 - **Rust** → rustup / cargo
 - **Docker** → [OrbStack](https://orbstack.dev)
@@ -26,7 +26,7 @@ zsh/
   plugins.zsh     # sources the 3 Homebrew-installed zsh plugins
   history.zsh     # history options + substring search keybindings
   git-prompt.zsh  # native git status prompt segment
-  node.zsh        # Volta-backed node version prompt segment
+  node.zsh        # mise-backed node version prompt segment
   rust.zsh        # cargo version prompt segment
   python.zsh      # uv-backed python version prompt segment
   time.zsh        # right-prompt command execution timer
@@ -47,7 +47,7 @@ nano/             # custom nanorc files
 
 - The git segment only appears inside a git work tree.
 - Node/Rust/Python segments only appear when the current folder looks like a
-  project of that kind (`package.json`/`node_modules`, `Cargo.toml`,
+  project of that kind (`package.json`/`node_modules`/`.nvmrc`/`.node-version`, `Cargo.toml`,
   `pyproject.toml`/`requirements.txt`/`.python-version`/etc.), so the prompt
   stays uncluttered everywhere else.
 - Git status icons (shown after the branch name): ✖ unmerged, ● staged,

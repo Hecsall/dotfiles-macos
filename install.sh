@@ -16,8 +16,9 @@ fi
 echo "==> Installing/updating tools from Brewfile"
 brew bundle --file="$ABS_DOTFILES_PATH/Brewfile"
 
-# Install latest Node LTS through volta
-volta install node
+# Node via mise: let it read .nvmrc/.node-version, then set the global default
+mise settings set idiomatic_version_file_enable_tools node
+mise use --global node@lts
 
 # Install Rust via the official rustup script (not Homebrew)
 if [[ ! -x "$HOME/.cargo/bin/rustc" ]]; then

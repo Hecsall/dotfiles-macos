@@ -8,6 +8,9 @@ zstyle ':completion:*' verbose true
 autoload -Uz compinit && compinit
 autoload -Uz add-zsh-hook
 
+# mise: switch tool versions (node) on cd, based on mise.toml/.nvmrc/etc.
+(( $+commands[mise] )) && eval "$(mise activate zsh)"
+
 unsetopt beep
 
 # Emacs-style keybindings

@@ -5,8 +5,8 @@
 brew "nano"
 brew "nanorc"
 
-# Node.js version manager (replaces nvm)
-brew "volta"
+# Tool version manager, used for Node.js
+brew "mise"
 
 # Python version/venv manager
 brew "uv"
